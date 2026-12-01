@@ -1,6 +1,12 @@
 {
   "fcstpauli_news": [
     {
+      "title_no": "November med kjeltringene: Stemningen på. Lyktene på. Mikrofonen på.",
+      "title_de": "Der November mit den Rabauken: Stimmung an. Laternen an. Mikro an.",
+      "url": "https://www.fcstpauli.com/news/rabauken-rueckblick-november-2026",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FRabauken%2FNews%2FMonats-R%25C3%25BCckblicke%2F2026%2F11-November-2026%2F_1200x630_crop_center-center_82_none%2FHeader.jpg%3Fv%3D1795778708%252C0.5064%252C0.463&w=400&output=webp&q=70"
+    },
+    {
       "title_no": "U17-laget fra ungdomsakademiet har kvalifisert seg til DFB-mesterskapsrunden for første gang!",
       "title_de": "U17 aus dem NLZ erstmals für DFB-Meisterrunde qualifiziert!",
       "url": "https://www.fcstpauli.com/news/yr-nachberichte-kw49-2026",
@@ -23,15 +29,23 @@
       "title_de": "24 Millerntore: Der FC St. Pauli Adventskalender in der App",
       "url": "https://www.fcstpauli.com/news/adventskalender-2026-app",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FMillerntor%2FStadion%2FSteinwappen%2F_1200x630_crop_center-center_82_none%2FIMG_2619.jpg%3Fv%3D1795711324%252C0.4937%252C0.4936&w=400&output=webp&q=70"
-    },
-    {
-      "title_no": "«Til slutt sitter vi tomhendte igjen, og det føles bittert.»",
-      "title_de": "„Am Ende stehen wir mit leeren Händen da und das fühlt sich bitter an“",
-      "url": "https://www.fcstpauli.com/news/stimmen-auswaertsspiel-dynamo-dresden-2627",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2F1-Ligaspiele-Pokalspiele%2F13-Dresden-A%2F_1200x630_crop_center-center_82_none%2FFCSP_YD-01566.jpg%3Fv%3D1795876066%252C0.5214%252C0.4887&w=400&output=webp&q=70"
     }
   ],
   "millernton_news": [
+    {
+      "title_no": "Plassering på Millerntor – 1. desember 2026",
+      "title_de": "Lage am Millerntor – 01. Dezember 2026",
+      "url": "https://millernton.de/2026/12/01/lage-am-millerntor-01-dezember-2026/",
+      "date": "1. desember",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2020%2F08%2FLage_Titel1-e1647953710160.jpg&w=400&output=webp&q=70"
+    },
+    {
+      "title_no": "MillernTon Adventskalender 2026 – Dør 1",
+      "title_de": "MillernTon-Adventskalender 2026 – Tür 1",
+      "url": "https://millernton.de/2026/12/01/millernton-adventskalender-2026-tuer-1/",
+      "date": "1. desember",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2023%2F11%2Ffcsp-s04_20230923_stefangroenveld_201225205.jpg&w=400&output=webp&q=70"
+    },
     {
       "title_no": "1. Kvinner: 3:1 mot Walddörfer SV",
       "title_de": "1. Frauen: 3:1 gegen Walddörfer SV",
@@ -52,20 +66,6 @@
       "url": "https://millernton.de/2026/11/30/millernton-adventskalender-2026/",
       "date": "30. november",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2023%2F11%2Ffcsp-s04_20230923_stefangroenveld_201225205.jpg&w=400&output=webp&q=70"
-    },
-    {
-      "title_no": "«Det er fotball. Det er ikke bare 90 minutter.»",
-      "title_de": "„So ist Fußball. Es sind halt nicht nur 90 Minuten.“",
-      "url": "https://millernton.de/2026/11/29/so-ist-fussball-es-sind-halt-nicht-nur-90-minuten/",
-      "date": "29. november",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2026%2F11%2FSGD_FCSP_20261128.jpg&w=400&output=webp&q=70"
-    },
-    {
-      "title_no": "Etter kampen – SG Dynamo Dresden (A) – Kamprunde 13 – Sesongen 2026/27",
-      "title_de": "Nach dem Spiel – SG Dynamo Dresden (A) – Spieltag 13 – Saison 2026/27",
-      "url": "https://millernton.de/2026/11/29/202627-sp13-nds-sg-dynamo-dresden-fc-st-pauli/",
-      "date": "29. november",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2026%2F11%2FNdS-SGD-28112026.jpg&w=400&output=webp&q=70"
     }
   ],
   "next_match": {
@@ -823,5 +823,5 @@
   "medlemstall": {
     "betalende": 32
   },
-  "updated": "2026-11-30T19:42:43Z"
+  "updated": "2026-12-01T23:57:30Z"
 }
