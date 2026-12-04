@@ -1,6 +1,12 @@
 {
   "fcstpauli_news": [
     {
+      "title_no": "Zum neuen Jahr: U23 verpflichtet Aaron Morris",
+      "title_de": "Zum neuen Jahr: U23 verpflichtet Aaron Morris",
+      "url": "https://www.fcstpauli.com/news/u23-verpflichtet-aaron-morris-zur-rueckrunde",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F2-Nachwuchs%2FSaison-2026-2027%2FU23%2FNeuzug%25C3%25A4nge%2F_1200x630_crop_center-center_82_none%2FFCSP_YD-01702.jpg%3Fv%3D1796295628%252C0.5067%252C0.3414&w=400&output=webp&q=70"
+    },
+    {
       "title_no": "Motstandersjekk 1. FC Heidenheim: Sterk klubblojalitet og utmerkede dødballer",
       "title_de": "Gegnercheck 1. FC Heidenheim: Viel Vereinstreue und starke Standards",
       "url": "https://www.fcstpauli.com/news/gegnercheck-heimspiel-1-fc-heidenheim-2627",
@@ -11,12 +17,6 @@
       "title_de": "Ticket-Infos zum Spiel bei Eintracht Braunschweig",
       "url": "https://www.fcstpauli.com/news/ticket-infos-auswaertsspiel-eintracht-braunschweig-2627",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2FGegner%2FBraunschweig%2F_1200x630_crop_center-center_82_none%2F2627_MD02_EBSBOC_BS_002.jpg%3Fv%3D1796214291&w=400&output=webp&q=70"
-    },
-    {
-      "title_no": "«Vi kan være irriterte over det, men vi kan ikke endre det lenger.»",
-      "title_de": "„Wir können uns darüber ärgern, es aber nicht mehr ändern“",
-      "url": "https://www.fcstpauli.com/news/presserunde-tomoya-ando-vor-heimspiel-heidenheim-2627",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2FMannschaft%2FAndo%2F_1200x630_crop_center-center_82_none%2FFCP09560.jpg%3Fv%3D1796214337%252C0.522%252C0.2931&w=400&output=webp&q=70"
     },
     {
       "title_no": "November med kjeltringene: Stemningen på. Lyktene på. Mikrofonen på.",
@@ -32,6 +32,20 @@
     }
   ],
   "millernton_news": [
+    {
+      "title_no": "Vor dem Spiel – 1. FC Heidenheim (H) – Spieltag 14 – Saison 2026/27",
+      "title_de": "Vor dem Spiel – 1. FC Heidenheim (H) – Spieltag 14 – Saison 2026/27",
+      "url": "https://millernton.de/2026/12/03/fc-st-pauli-podcast-202627-sp14-vds-1fcheidenheim/",
+      "date": "3. desember",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2022%2F09%2FPB_FCSPHeidenh18032022_0017-scaled.jpg&w=400&output=webp&q=70"
+    },
+    {
+      "title_no": "Lage am Millerntor – 03. Dezember 2026",
+      "title_de": "Lage am Millerntor – 03. Dezember 2026",
+      "url": "https://millernton.de/2026/12/03/lage-am-millerntor-03-dezember-2026/",
+      "date": "3. desember",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2020%2F08%2FLage_Titel1-e1647953710160.jpg&w=400&output=webp&q=70"
+    },
     {
       "title_no": "MillernTon Adventskalender 2026 – Dør 3",
       "title_de": "MillernTon-Adventskalender 2026 – Tür 3",
@@ -51,20 +65,6 @@
       "title_de": "MillernTon-Adventskalender 2026 – Tür 2",
       "url": "https://millernton.de/2026/12/02/millernton-adventskalender-2026-tuer-2/",
       "date": "2. desember",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2023%2F11%2Ffcsp-s04_20230923_stefangroenveld_201225205.jpg&w=400&output=webp&q=70"
-    },
-    {
-      "title_no": "Plassering på Millerntor – 1. desember 2026",
-      "title_de": "Lage am Millerntor – 01. Dezember 2026",
-      "url": "https://millernton.de/2026/12/01/lage-am-millerntor-01-dezember-2026/",
-      "date": "1. desember",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2020%2F08%2FLage_Titel1-e1647953710160.jpg&w=400&output=webp&q=70"
-    },
-    {
-      "title_no": "MillernTon Adventskalender 2026 – Dør 1",
-      "title_de": "MillernTon-Adventskalender 2026 – Tür 1",
-      "url": "https://millernton.de/2026/12/01/millernton-adventskalender-2026-tuer-1/",
-      "date": "1. desember",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2023%2F11%2Ffcsp-s04_20230923_stefangroenveld_201225205.jpg&w=400&output=webp&q=70"
     }
   ],
@@ -823,5 +823,5 @@
   "medlemstall": {
     "betalende": 32
   },
-  "updated": "2026-12-03T08:13:06Z"
+  "updated": "2026-12-04T06:00:42Z"
 }
