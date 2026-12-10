@@ -1,10 +1,22 @@
 {
   "fcstpauli_news": [
     {
-      "title_no": "Billettinformasjon til kampen hos SpVgg Greuther Fürth",
-      "title_de": "Ticket-Infos zum Spiel bei der SpVgg Greuther Fürth",
-      "url": "https://www.fcstpauli.com/news/ticket-infos-auswaertsspiel-spvgg-greuther-fuerth-2627",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2FGegner%2FF%25C3%25BCrth%2F_1200x630_crop_center-center_82_none%2F260814_LSimon-53_N6aCC0tZ_20260816014431.jpg%3Fv%3D1796631897%252C0.5497%252C0.5708&w=400&output=webp&q=70"
+      "title_no": "Motstandersjekk VfL Osnabrück: Stopp i restruktureringen og comeback-spilleren Kyereh",
+      "title_de": "Gegnercheck VfL Osnabrück: Stockende Sanierung und Comebacker Kyereh",
+      "url": "https://www.fcstpauli.com/news/gegnercheck-auswaertsspiel-vfl-osnabrueck-2627",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2FGegner%2FOsnabr%25C3%25BCck%2F_1200x630_crop_center-center_82_none%2FWITTERS_2358777.jpg%3Fv%3D1796904235%252C0.4447%252C0.2948&w=400&output=webp&q=70"
+    },
+    {
+      "title_no": "Det nye fotballåret sparkes i gang på Millerntor – og du kan være der!",
+      "title_de": "Das neue Fußballjahr startet am Millerntor – und Du kannst dabei sein!",
+      "url": "https://www.fcstpauli.com/news/rabauken-angebote-testspiel-fc-luzern",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FRabauken%2FNews%2FTest-Luzern%2F_1200x630_crop_center-center_82_none%2FRabauken-Block-Millerntor.jpg%3Fv%3D1796718881%252C0.4712%252C0.7202&w=400&output=webp&q=70"
+    },
+    {
+      "title_no": "«Gå ut der med samme energi som mot Heidenheim»",
+      "title_de": "„Mit der Energie wie gegen Heidenheim rausgehen“",
+      "url": "https://www.fcstpauli.com/news/presserunde-branimir-hrgota-auswaertsspiel-vfl-osnabrueck-2627",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2FMannschaft%2FHrgota%2F_1200x630_crop_center-center_82_none%2FFCSP_YD-02749.jpg%3Fv%3D1796890370%252C0.5021%252C0.4994&w=400&output=webp&q=70"
     },
     {
       "title_no": "Auksjon 20359: FC St. Pauli samler inn penger til folk i distriktet",
@@ -17,21 +29,30 @@
       "title_de": "Kurz und knackig Dezember 2026",
       "url": "https://www.fcstpauli.com/news/kurz-und-knackig-dezember-2026",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FMillerntor%2FStadion%2FFlaggen-Sticker%2FSticker%2F_1200x630_crop_center-center_82_none%2FIMG_3713.jpg%3Fv%3D1796270128%252C0.4714%252C0.4983&w=400&output=webp&q=70"
-    },
-    {
-      "title_no": "Slik vil NLZ-prestasjonsområdet fortsette i mesterskapsrunden i DFB-ungdomsligaen.",
-      "title_de": "So geht es für den NLZ-Leistungsbereich in der Meisterrunde der DFB-Nachwuchsliga weiter",
-      "url": "https://www.fcstpauli.com/news/so-geht-es-fuer-die-u17-in-der-meisterrunde-der-dfb-nachwuchsliga-weiter",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F2-Nachwuchs%2FSaison-2026-2027%2FLeistungsbereich%2F_1200x630_crop_center-center_82_none%2F0G5A9966.jpg%3Fv%3D1796636808%252C0.4637%252C0.3045&w=400&output=webp&q=70"
-    },
-    {
-      "title_no": "Utenfor banen: Invitasjon til BarCamp Men@Work på Millerntor",
-      "title_de": "Abseits vom Spiel: Einladung zum BarCamp Men@Work am Millerntor",
-      "url": "https://www.fcstpauli.com/news/einladung-zum-barcamp-men-work-am-millerntor",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FMillerntor%2FStadion%2FS%25C3%25BCdtrib%25C3%25BCne%2F_1200x630_crop_center-center_82_none%2FFCP04561.jpg%3Fv%3D1796246883%252C0.4894%252C0.4748&w=400&output=webp&q=70"
     }
   ],
   "millernton_news": [
+    {
+      "title_no": "Før kampen – VfL Osnabrück (A) – Kamprunde 15 – Sesongen 2026/27",
+      "title_de": "Vor dem Spiel – VfL Osnabrück (A) – Spieltag 15 – Saison 2026/27",
+      "url": "https://millernton.de/2026/12/10/202627-sp15-vds-vfl-osnabrueck-fc-st-pauli/",
+      "date": "10. desember",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2026%2F12%2Ffcspfch_20261206_stefangroenveld_fcsp15161488.jpg&w=400&output=webp&q=70"
+    },
+    {
+      "title_no": "Plassering på Millerntor – 10. desember 2026",
+      "title_de": "Lage am Millerntor – 10. Dezember 2026",
+      "url": "https://millernton.de/2026/12/10/lage-am-millerntor-10-dezember-2026/",
+      "date": "10. desember",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2020%2F08%2FLage_Titel1-e1647953710160.jpg&w=400&output=webp&q=70"
+    },
+    {
+      "title_no": "MillernTon Adventskalender 2026 – Dør 10",
+      "title_de": "MillernTon-Adventskalender 2026 – Tür 10",
+      "url": "https://millernton.de/2026/12/10/millernton-adventskalender-2026-tuer-10/",
+      "date": "10. desember",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2023%2F11%2Ffcsp-s04_20230923_stefangroenveld_201225205.jpg&w=400&output=webp&q=70"
+    },
     {
       "title_no": "Beliggenhet på Millerntor – 9. desember 2026",
       "title_de": "Lage am Millerntor – 09. Dezember 2026",
@@ -44,27 +65,6 @@
       "title_de": "MillernTon-Adventskalender 2026 – Tür 9",
       "url": "https://millernton.de/2026/12/09/millernton-adventskalender-2026-tuer-9/",
       "date": "9. desember",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2023%2F11%2Ffcsp-s04_20230923_stefangroenveld_201225205.jpg&w=400&output=webp&q=70"
-    },
-    {
-      "title_no": "Etter kampen – 1. FC Heidenheim (H) – Kamprunde 14 – Sesongen 2026/27",
-      "title_de": "Nach dem Spiel – 1. FC Heidenheim (H) – Spieltag 14 – Saison 2026/27",
-      "url": "https://millernton.de/2026/12/08/fc-st-pauli-podcast-202627-sp14-nds-1fcheidenheim/",
-      "date": "8. desember",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2026%2F12%2Ffcspfch_20261206_stefangroenveld_fcsp15351498-1.jpg&w=400&output=webp&q=70"
-    },
-    {
-      "title_no": "Beliggenhet på Millerntor – 8. desember 2026",
-      "title_de": "Lage am Millerntor – 08. Dezember 2026",
-      "url": "https://millernton.de/2026/12/08/lage-am-millerntor-08-dezember-2026/",
-      "date": "8. desember",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2020%2F08%2FLage_Titel1-e1647953710160.jpg&w=400&output=webp&q=70"
-    },
-    {
-      "title_no": "MillernTon Adventskalender 2026 – Dør 8",
-      "title_de": "MillernTon-Adventskalender 2026 – Tür 8",
-      "url": "https://millernton.de/2026/12/08/millernton-adventskalender-2026-tuer-8/",
-      "date": "8. desember",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2023%2F11%2Ffcsp-s04_20230923_stefangroenveld_201225205.jpg&w=400&output=webp&q=70"
     }
   ],
@@ -823,5 +823,5 @@
   "medlemstall": {
     "betalende": 32
   },
-  "updated": "2026-12-09T21:40:38Z"
+  "updated": "2026-12-10T20:57:39Z"
 }
