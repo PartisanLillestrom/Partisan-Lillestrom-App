@@ -2,14 +2,41 @@ name: Oppdater nyheter og kampdata
 
 on:
   schedule:
-    # Tolv kjøringer daglig, én i timen 07-18 norsk sommertid. GitHub
-    # forsinker for tiden scheduled-kjøringer med ~3 timer og dropper en
-    # del helt, så vi overbooker kraftig - naturlig frafall og forsinkelse
-    # gir likevel jevnlige oppdateringer gjennom hele dagen. Skriptet
-    # committer kun ved endringer. Skjeve minuttall unngår køen på :00.
-    # Tidene er UTC; norsk tid er +2 om sommeren, +1 om vinteren.
-    - cron: '17 5,7,9,11,13,15 * * *'   # 07:17, 09:17, 11:17, 13:17, 15:17, 17:17 sommertid
-    - cron: '43 6,8,10,12,14,16 * * *'  # 08:43, 10:43, 12:43, 14:43, 16:43, 18:43 sommertid
+    # Én kjøring i timen, hele døgnet. Dette erstatter tolv kjøringer
+    # lagt mellom 05:17 og 16:43 UTC, som ga for lang tid mellom
+    # nyhetsoppdateringene. Målt på data.json-historikken for 26.11-02.12:
+    #
+    #   2,4 oppdateringer per døgn av 12 planlagte
+    #   median 1,2 timers forsinkelse, snitt 2,7, verste 7,8
+    #   bare 18 av 75 kjøringer startet innen en halvtime
+    #   fem opphold over 12 timer på én uke, verste 28 timer
+    #   INGEN oppdatering mellom midnatt og 12 UTC på tre uker
+    #
+    # Det siste er kjernen: de syv kjøringene som lå i UTC-formiddagen ble
+    # forsinket ut av formiddagen eller droppet, hver dag i tre uker. En
+    # sak publisert om morgenen i Hamburg kom derfor ikke inn før ut på
+    # ettermiddagen - eller dagen etter.
+    #
+    # GitHub tilbyr ingen annen tidsutløser enn schedule, og forsinkelsen
+    # kan vi ikke påvirke. Det vi kan gjøre er å ha kjøringer i kø døgnet
+    # rundt, slik at det aldri går mange timer uten at én av dem slipper
+    # gjennom. Simulert på den målte forsinkelsen, og pessimistisk antatt at
+    # bare hver femte kjøring faktisk starter, blir ventetiden fra en sak
+    # publiseres til den plukkes opp:
+    #
+    #   12 per døgn (som var)   median 7,1 t    9 av 10 under 24 t
+    #   hver time               median 3,5 t    9 av 10 under 24 t
+    #   hver halvtime           median 1,7 t    9 av 10 under 5,9 t
+    #   hvert 20. minutt        median 1,2 t    9 av 10 under 3,9 t
+    #
+    # Halvtimen er vippepunktet; tettere gir lite. Det er mulig fordi
+    # artikkel-cachen i update_data.py gjorde kjøringene billige: en
+    # kjøring uten nye saker henter bare de to oversiktssidene, RSS-en og
+    # ett OpenLigaDB-kall, i stedet for å laste ned hver enkelt artikkel på
+    # nytt. Skriptet committer bare når noe har endret seg, og repoet er
+    # offentlig, så Actions-minuttene er gratis. Minuttene 7 og 37 unngår
+    # køen på :00 og :30.
+    - cron: '7,37 * * * *'
   workflow_dispatch:
 
 permissions:
