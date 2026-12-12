@@ -135,6 +135,47 @@ def _mymemory(text: str, src: str) -> str:
 
 # Teller for loggen, slik at det er synlig om cachen faktisk sparer kall
 _OVERSETT_TELLER = {"gjenbrukt": 0, "oversatt": 0}
+_META_TELLER = {"gjenbrukt": 0, "hentet": 0}
+
+
+def bygg_artikkel_cache(gammel: dict) -> dict:
+    """Kart fra artikkel-URL til metadataene vi alt har hentet for den.
+
+    En artikkel staar typisk i data.json i flere dager. Uten dette hentes
+    tittel, bilde og publiseringstidspunkt paa nytt for hver av dem ved
+    hver kjoering: rundt 20 forespoersler til fcstpauli.com og
+    millernton.de hver gang, nesten alt for saker som ikke har endret seg.
+    Det er den kostnaden som gjorde det dyrt aa kjoere ofte - og det var
+    sjeldne kjoeringer som gjorde at nyhetene kom for seint.
+
+    Med cachen koster en kjoering uten nye saker bare de to
+    oversiktssidene. En publisert artikkel endrer sjelden tittel eller
+    bilde, og en sak som faller ut av data.json faller ogsaa ut av cachen,
+    saa den kan ikke holde liv i noe gammelt.
+
+    Krever title_de for aa regnes som brukbar; url er noekkelen."""
+    cache = {}
+    for felt in ("fcstpauli_news", "millernton_news"):
+        for it in (gammel.get(felt) or []):
+            url = (it.get("url") or "").strip()
+            de = (it.get("title_de") or "").strip()
+            if not url or not de:
+                continue
+            cache[url] = {"title_de": de,
+                          "image": it.get("image") or "",
+                          "publisert": it.get("publisert") or ""}
+    return cache
+
+
+def artikkel_meta(url: str, cache: dict = None) -> tuple:
+    """fetch_article_meta() med cache paa URL. Returnerer
+    (title_de, image, publisert)."""
+    if cache is not None and url in cache:
+        c = cache[url]
+        _META_TELLER["gjenbrukt"] += 1
+        return c["title_de"], c["image"], c["publisert"]
+    _META_TELLER["hentet"] += 1
+    return fetch_article_meta(url)
 
 
 def bygg_oversettelses_cache(gammel: dict) -> dict:
@@ -1009,12 +1050,20 @@ def main() -> int:
     # daglig, og MyMemory-kvoten brukes opp paa arbeid vi alt har gjort.
     gammel = les_gammel_data()
     cache = bygg_oversettelses_cache(gammel)
+    meta_cache = bygg_artikkel_cache(gammel)
     print(f"Oversettelses-cache: {len(cache)} kjente titler fra forrige kjoring")
+    print(f"Artikkel-cache: {len(meta_cache)} kjente URL-er fra forrige kjoring")
 
     # --- MillernTon ---
     rss_items = fetch_millernton_rss()
     for it in rss_items:
-        it["image"] = fetch_og_image(it["url"])
+        kjent = meta_cache.get(it["url"])
+        if kjent and kjent["image"]:
+            it["image"] = kjent["image"]
+            _META_TELLER["gjenbrukt"] += 1
+        else:
+            _META_TELLER["hentet"] += 1
+            it["image"] = fetch_og_image(it["url"])
         it["title_no"] = translate_to_no(it["title_de"], cache)
 
     # --- fcstpauli.com ---
@@ -1025,7 +1074,7 @@ def main() -> int:
     kandidater = fetch_fcstpauli_news_urls(limit=5, per_seksjon=6)
     raa = []
     for url in kandidater:
-        title_de, image_url, publisert = fetch_article_meta(url)
+        title_de, image_url, publisert = artikkel_meta(url, meta_cache)
         if not title_de:
             continue
         raa.append({"title_de": title_de, "url": url, "image": image_url,
@@ -1046,9 +1095,16 @@ def main() -> int:
             "title_de": x["title_de"],
             "url": x["url"],
             "image": x["image"],
+            # publisert lagres for at neste kjoering skal kunne gjenbruke
+            # den via artikkel-cachen i stedet for aa hente artikkelen paa
+            # nytt. Appen leser feltet ikke, men det gjor det ogsaa synlig
+            # i data.json om datoutlesingen slutter aa virke.
+            "publisert": x["publisert"],
         })
     if fcstpauli_items:
         print(f"fcstpauli: {len(raa)} kandidater -> beholder {len(fcstpauli_items)} nyeste")
+    print(f"Artikkel-metadata: {_META_TELLER['gjenbrukt']} gjenbrukt, "
+          f"{_META_TELLER['hentet']} hentet")
 
     # --- Neste kamp og hele kampplanen (deler ett OpenLigaDB-kall) ---
     next_match = fetch_next_match_fcstpauli()
