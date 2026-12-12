@@ -1,5 +1,11 @@
 # Endringslogg — Partisan Lillestrøm App
 
+## v2.6 — 2. desember 2026
+- **Nyhetene kommer raskere.** Oppdateringene kom for sjeldent: målt på data.json-historikken 26.11–02.12 ble det 2,4 oppdateringer per døgn av 12 planlagte, med fem opphold over 12 timer på én uke og 28 timer som verste. Ingen oppdatering i det hele tatt mellom midnatt og 12 UTC på tre uker — de syv kjøringene som lå i UTC-formiddagen ble forsinket ut av formiddagen eller droppet, hver dag. Årsaken er GitHubs kø: median 1,2 timers forsinkelse, snitt 2,7, verste 7,8, og bare 18 av 75 kjøringer startet innen en halvtime
+- **Timeplan:** `update-data.yml` kjører nå hver halvtime, hele døgnet, i stedet for tolv ganger mellom 05:17 og 16:43 UTC. Simulert på den målte forsinkelsen faller ventetiden fra en sak publiseres til den plukkes opp fra 7,1 til 1,7 timer (median), og verstefallet fra et døgn til under 6 timer
+- **Artikkel-cache:** `update_data.py` gjenbruker tittel, bilde og publiseringstidspunkt per URL fra forrige `data.json`. En kjøring uten nye saker henter nå bare de to oversiktssidene, RSS-en og ett OpenLigaDB-kall — i stedet for å laste ned alle ti artiklene på nytt. Det er dette som gjør halvtimesplanen mulig uten å belaste fcstpauli.com og millernton.de mer enn før
+- **`publisert` lagres i data.json.** Appen leser det ikke, men cachen trenger det — og det gjør det synlig i fila om datoutlesingen slutter å virke, som ikke var mulig å se før
+
 ## v2.5 — 20. oktober 2026
 - **Tester:** Ni testsett lagt inn i `tests/` — tipping og omberamming, escaping, ICS mot RFC 5545, datapipelinen, resultathentingen, oppstart av alle script-blokker, navigasjon mellom alle sider, feilhåndtering når data.json/Firebase/localStorage svikter, og bildekrymping mot Firebase-grensen. Kjøres med `npm test`; ingen av dem går på nettet
 - **Robusthet:** All bruk av localStorage går gjennom lsGet/lsSet/lsDel — appen krasjer ikke lenger i privat nettlesermodus eller når lagring er blokkert (Arrangementer sluttet å virke helt)
