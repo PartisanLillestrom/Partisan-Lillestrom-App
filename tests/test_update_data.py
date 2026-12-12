@@ -150,5 +150,67 @@ ok(u.translate_to_no("Sieg im Derby", cache) == "Seier i derbyet", "treff i cach
 ok(u._OVERSETT_TELLER["gjenbrukt"] == 1 and u._OVERSETT_TELLER["oversatt"] == 0,
    "cachetreff teller som gjenbrukt, og ingen API-kall ble gjort")
 
+# --------------------------------------------------------------------------
+overskrift("Artikkel-cachen")
+# Uten den hentes tittel, bilde og dato for hver av de ti sakene paa nytt
+# ved hver kjoering - rundt 20 forespoersler til fcstpauli.com og
+# millernton.de, nesten alt for saker som ikke har endret seg. Det var den
+# kostnaden som gjorde det dyrt aa kjoere ofte, og sjeldne kjoeringer som
+# gjorde at nyhetene kom for seint.
+
+gammel = {
+    "fcstpauli_news": [
+        {"url": "https://x/a", "title_de": "Sieg im Derby", "title_no": "Seier i derbyet",
+         "image": "https://x/a.jpg", "publisert": "2026-12-01T13:55"},
+        {"url": "https://x/b", "title_de": "Uten bilde", "title_no": "Uten bilde",
+         "image": "", "publisert": ""},
+        {"url": "https://x/c", "title_de": "", "title_no": "", "image": "https://x/c.jpg"},
+    ],
+    "millernton_news": [
+        {"url": "https://m/1", "title_de": "Neue Kurve", "title_no": "Ny sving",
+         "image": "https://m/1.jpg"},
+    ],
+}
+mc = u.bygg_artikkel_cache(gammel)
+ok(set(mc) == {"https://x/a", "https://x/b", "https://m/1"},
+   f"kjente URL-er: {sorted(mc)}")
+ok("https://x/c" not in mc, "sak uten title_de regnes ikke som brukbar")
+ok(mc["https://x/a"]["publisert"] == "2026-12-01T13:55",
+   "publiseringstidspunktet overlever til neste kjoring")
+ok(mc["https://m/1"]["image"] == "https://m/1.jpg", "millernton-bildet caches ogsaa")
+ok(u.bygg_artikkel_cache({}) == {}, "tom data.json gir tom cache")
+
+for n in ("gjenbrukt", "hentet"):
+    u._META_TELLER[n] = 0
+t_de, bilde, pub = u.artikkel_meta("https://x/a", mc)
+ok((t_de, bilde, pub) == ("Sieg im Derby", "https://x/a.jpg", "2026-12-01T13:55"),
+   "treff i cache gir metadataene tilbake uendret")
+ok(u._META_TELLER == {"gjenbrukt": 1, "hentet": 0},
+   f"ingen nettverkskall ved treff: {u._META_TELLER}")
+
+# Ukjent URL maa hentes. Vi bytter ut fetch_article_meta slik at testen
+# ikke gaar paa nettet, og sjekker at den faktisk blir kalt.
+kalt = []
+ekte, u.fetch_article_meta = u.fetch_article_meta, lambda url: (kalt.append(url), ("Ny sak", "", ""))[1]
+t_de, _, _ = u.artikkel_meta("https://x/ny", mc)
+u.fetch_article_meta = ekte
+ok(kalt == ["https://x/ny"], "ukjent URL hentes")
+ok(t_de == "Ny sak", "og metadataene kommer fra hentingen")
+ok(u._META_TELLER["hentet"] == 1, "telleren skiller gjenbruk fra henting")
+
+kalt.clear()
+ekte, u.fetch_article_meta = u.fetch_article_meta, lambda url: (kalt.append(url), ("Hentet", "", ""))[1]
+res = u.artikkel_meta("https://x/a", None)
+u.fetch_article_meta = ekte
+ok(kalt == ["https://x/a"] and res[0] == "Hentet",
+   "cache=None hopper over cachen og henter, ogsaa for en kjent URL")
+
+# Cachen kan ikke holde liv i en sak som har falt ut av data.json: den
+# bygges fra forrige data.json, saa det som er borte derfra er borte her.
+uten_a = {"fcstpauli_news": [x for x in gammel["fcstpauli_news"] if x["url"] != "https://x/a"],
+          "millernton_news": gammel["millernton_news"]}
+ok("https://x/a" not in u.bygg_artikkel_cache(uten_a),
+   "sak som faller ut av data.json faller ogsaa ut av cachen")
+
 print("\n" + (f"{FEIL} AVVIK" if FEIL else "Alle kontroller OK"))
 sys.exit(1 if FEIL else 0)
