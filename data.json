@@ -1,14 +1,14 @@
 {
   "fcstpauli_news": [
     {
-      "title_no": "„Wir haben leidenschaftlich verteidigt und alles reingeworfen“",
+      "title_no": "«Vi forsvarte oss lidenskapelig og ga alt.»",
       "title_de": "„Wir haben leidenschaftlich verteidigt und alles reingeworfen“",
       "url": "https://www.fcstpauli.com/news/stimmen-auswaertsspiel-vfl-osnabrueck-2627",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2F1-Ligaspiele-Pokalspiele%2F15-Osnabr%25C3%25BCck-A%2F_1200x630_crop_center-center_82_none%2FWITTERS_2398378.jpg%3Fv%3D1797174358%252C0.5297%252C0.3231&w=400&output=webp&q=70",
       "publisert": "2026-12-13T00:00"
     },
     {
-      "title_no": "Nach Rot für Pyrka: Kiezkicker erkämpfen sich einen Punkt in Osnabrück",
+      "title_no": "Etter Pyrkas røde kort: Kiezkicker kjemper om poenget i Osnabrück",
       "title_de": "Nach Rot für Pyrka: Kiezkicker erkämpfen sich einen Punkt in Osnabrück",
       "url": "https://www.fcstpauli.com/news/spielbericht-auswaertsspiel-vfl-osnabrueck-2627",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2F1-Ligaspiele-Pokalspiele%2F15-Osnabr%25C3%25BCck-A%2F_1200x630_crop_center-center_82_none%2FWITTERS_2398408.jpg%3Fv%3D1797173144%252C0.5077%252C0.2975&w=400&output=webp&q=70",
@@ -22,14 +22,14 @@
       "publisert": "2026-12-12T00:00"
     },
     {
-      "title_no": "Kurz und knackig Dezember 2026",
+      "title_no": "Kort og søt desember 2026",
       "title_de": "Kurz und knackig Dezember 2026",
       "url": "https://www.fcstpauli.com/news/kurz-und-knackig-dezember-2026",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FMillerntor%2FStadion%2FFlaggen-Sticker%2FSticker%2F_1200x630_crop_center-center_82_none%2FIMG_3713.jpg%3Fv%3D1797006482%252C0.4714%252C0.4983&w=400&output=webp&q=70",
       "publisert": "2026-12-11T00:00"
     },
     {
-      "title_no": "Finale Infos zum Jingle Health Bells",
+      "title_no": "Siste informasjon om Jingle Health Bells",
       "title_de": "Finale Infos zum Jingle Health Bells",
       "url": "https://www.fcstpauli.com/news/finale-infos-jingle-health-bells-2026",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FBusiness%2FSponsoren%2FTechniker%2FJingles-Health-Bells-2026%2F_1200x630_crop_center-center_82_none%2FJHB-2026-Grafik.jpg%3Fv%3D1797006427%252C0.7007%252C0.526&w=400&output=webp&q=70",
@@ -828,5 +828,5 @@
   "medlemstall": {
     "betalende": 32
   },
-  "updated": "2026-12-13T21:32:05Z"
+  "updated": "2026-12-14T01:42:10Z"
 }
