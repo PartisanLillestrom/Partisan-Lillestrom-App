@@ -1,17 +1,31 @@
 {
   "fcstpauli_news": [
     {
+      "title_no": "U15 er regionale ligamestere om høsten - U14 vinner Nordcupen - U13 vinner DARYSE-cupen",
+      "title_de": "U15 ist Regionalliga-Herbstmeister - U14 siegt im Nordcup - U13 gewinnt DARYSE-Cup",
+      "url": "https://www.fcstpauli.com/news/yr-nachberichte-kw51-2026",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F2-Nachwuchs%2FSaison-2026-2027%2FAufbaubereich%2F_1200x630_crop_center-center_82_none%2F1087878%2FIMG_5543-2.jpg%3Fv%3D1797327479%252C0.5012%252C0.5955&w=400&output=webp&q=70",
+      "publisert": "2026-12-15T00:00"
+    },
+    {
+      "title_no": "I vinterferien: Åpningstider og kontaktinformasjon for FC St. Pauli",
+      "title_de": "In der Winterpause: Öffnungszeiten und Erreichbarkeit beim FC St. Pauli",
+      "url": "https://www.fcstpauli.com/news/oeffnungszeiten-und-erreichbarkeit-in-der-winterpause-winterpause-2627",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FMillerntor%2FStadion%2FSteinwappen%2F_1200x630_crop_center-center_82_none%2FIMG_2619.jpg%3Fv%3D1797006466%252C0.4937%252C0.4936&w=400&output=webp&q=70",
+      "publisert": "2026-12-15T00:00"
+    },
+    {
+      "title_no": "Rekord på auksjon 20359: Mer enn 30 000 euro for HEARTCORE ST. PAULI",
+      "title_de": "Rekord bei 20359-Auktion: Mehr als 30.000 Euro für HEARTCORE ST. PAULI",
+      "url": "https://www.fcstpauli.com/news/rekordergebnis-bei-20359-auktion",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FNachhaltigkeit-SVN%2FHEARTCORE-ST.-PAULI%2F20359-Auktion-Dez-2026%2F_1200x630_crop_center-center_82_none%2FSteinwappen-20359.jpg%3Fv%3D1797328901%252C0.4957%252C0.4501&w=400&output=webp&q=70",
+      "publisert": "2026-12-15T00:00"
+    },
+    {
       "title_no": "Pause i Regionalliga Nord: U23-vinterplanen",
       "title_de": "Pause in der Regionalliga Nord: Der Winterfahrplan der U23",
       "url": "https://www.fcstpauli.com/news/pause-in-der-regionalliga-nord-der-winterfahrplan-der-u23",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F2-Nachwuchs%2FSaison-2025-2026%2FU23%2FTraining%2FAllgemein%2F_1200x630_crop_center-center_82_none%2FFCSP_YD-05216.jpg%3Fv%3D1797255040%252C0.5943%252C0.2879&w=400&output=webp&q=70",
-      "publisert": "2026-12-14T00:00"
-    },
-    {
-      "title_no": "Skru opp varmen for fremtiden: Vann til Uganda",
-      "title_de": "Zukunft aufdrehen: Wasser für Uganda",
-      "url": "https://www.fcstpauli.com/news/viva-con-agua-spenden-heimspiel-hertha-bsc-2627",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FBusiness%2FSponsoren%2Fviva-con-aqua%2FWasserprojekt-Uganda%2F_1200x630_crop_center-center_82_none%2F02_20261204_VcA_FCSP_News_Artikel_5760x3240px.jpg%3Fv%3D1797231957%252C0.5585%252C0.5416&w=400&output=webp&q=70",
       "publisert": "2026-12-14T00:00"
     },
     {
@@ -20,23 +34,30 @@
       "url": "https://www.fcstpauli.com/news/stimmen-auswaertsspiel-vfl-osnabrueck-2627",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2F1-Ligaspiele-Pokalspiele%2F15-Osnabr%25C3%25BCck-A%2F_1200x630_crop_center-center_82_none%2FWITTERS_2398378.jpg%3Fv%3D1797174358%252C0.5297%252C0.3231&w=400&output=webp&q=70",
       "publisert": "2026-12-13T00:00"
-    },
-    {
-      "title_no": "Etter Pyrkas røde kort: Kiezkicker kjemper om poenget i Osnabrück",
-      "title_de": "Nach Rot für Pyrka: Kiezkicker erkämpfen sich einen Punkt in Osnabrück",
-      "url": "https://www.fcstpauli.com/news/spielbericht-auswaertsspiel-vfl-osnabrueck-2627",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2F1-Ligaspiele-Pokalspiele%2F15-Osnabr%25C3%25BCck-A%2F_1200x630_crop_center-center_82_none%2FWITTERS_2398408.jpg%3Fv%3D1797173144%252C0.5077%252C0.2975&w=400&output=webp&q=70",
-      "publisert": "2026-12-13T00:00"
-    },
-    {
-      "title_no": "Kort og søt desember 2026",
-      "title_de": "Kurz und knackig Dezember 2026",
-      "url": "https://www.fcstpauli.com/news/kurz-und-knackig-dezember-2026",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FMillerntor%2FStadion%2FFlaggen-Sticker%2FSticker%2F_1200x630_crop_center-center_82_none%2FIMG_3713.jpg%3Fv%3D1797006482%252C0.4714%252C0.4983&w=400&output=webp&q=70",
-      "publisert": "2026-12-11T00:00"
     }
   ],
   "millernton_news": [
+    {
+      "title_no": "Beliggenhet på Millerntor – 15. desember 2026",
+      "title_de": "Lage am Millerntor – 15. Dezember 2026",
+      "url": "https://millernton.de/2026/12/15/lage-am-millerntor-15-dezember-2026/",
+      "date": "15. desember",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2020%2F08%2FLage_Titel1-e1647953710160.jpg&w=400&output=webp&q=70"
+    },
+    {
+      "title_no": "MillernTon Adventskalender 2026 – Dør 15",
+      "title_de": "MillernTon-Adventskalender 2026 – Tür 15",
+      "url": "https://millernton.de/2026/12/15/millernton-adventskalender-2026-tuer-15/",
+      "date": "15. desember",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2023%2F11%2Ffcsp-s04_20230923_stefangroenveld_201225205.jpg&w=400&output=webp&q=70"
+    },
+    {
+      "title_no": "Etter kampen – VfL Osnabrück (A) – Kamprunde 15 – Sesongen 2026/27",
+      "title_de": "Nach dem Spiel – VfL Osnabrück (A) – Spieltag 15 – Saison 2026/27",
+      "url": "https://millernton.de/2026/12/14/202627-sp15-nds-vfl-osnabrueck/",
+      "date": "14. desember",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2026%2F12%2Fvflfcsp_20261213_stefangroenveld_fcsp15251632.jpg&w=400&output=webp&q=70"
+    },
     {
       "title_no": "– Vi hadde selvsagt høyere forventninger før kampen.",
       "title_de": "„Wir hatten uns vor dem Spiel natürlich mehr vorgenommen“",
@@ -50,27 +71,6 @@
       "url": "https://millernton.de/2026/12/14/lage-am-millerntor-14-dezember-2026/",
       "date": "14. desember",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2020%2F08%2FLage_Titel1-e1647953710160.jpg&w=400&output=webp&q=70"
-    },
-    {
-      "title_no": "MillernTon Adventskalender 2026 – Dør 14",
-      "title_de": "MillernTon-Adventskalender 2026 – Tür 14",
-      "url": "https://millernton.de/2026/12/14/millernton-adventskalender-2026-tuer-14/",
-      "date": "14. desember",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2023%2F11%2Ffcsp-s04_20230923_stefangroenveld_201225205.jpg&w=400&output=webp&q=70"
-    },
-    {
-      "title_no": "VfL Osnabrück vs. FC St. Pauli 0:0 – Ett poeng vunnet, ingen gratulasjoner.",
-      "title_de": "VfL Osnabrück vs. FC St. Pauli 0:0 – Punktgewinn, ohne Gratulation",
-      "url": "https://millernton.de/2026/12/14/vfl-osnabrueck-vs-fc-st-pauli-00-punktgewinn-ohne-gratulation/",
-      "date": "14. desember",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2026%2F12%2Fvflfcsp_20261213_stefangroenveld_fcsp14541617.jpg&w=400&output=webp&q=70"
-    },
-    {
-      "title_no": "MillernTon Adventskalender 2026 – Dør 13",
-      "title_de": "MillernTon-Adventskalender 2026 – Tür 13",
-      "url": "https://millernton.de/2026/12/13/millernton-adventskalender-2026-tuer-13/",
-      "date": "13. desember",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmillernton.de%2Fwp-content%2Fuploads%2F2023%2F11%2Ffcsp-s04_20230923_stefangroenveld_201225205.jpg&w=400&output=webp&q=70"
     }
   ],
   "next_match": {
@@ -828,5 +828,5 @@
   "medlemstall": {
     "betalende": 32
   },
-  "updated": "2026-12-14T17:09:02Z"
+  "updated": "2026-12-15T13:28:12Z"
 }
