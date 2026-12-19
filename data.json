@@ -1,6 +1,20 @@
 {
   "fcstpauli_news": [
     {
+      "title_no": "«Kampen gjenspeiler første halvdel av sesongen ganske bra.»",
+      "title_de": "„Das Spiel spiegelt die Hinrunde ganz gut wider“",
+      "url": "https://www.fcstpauli.com/news/stimmen-heimspiel-hertha-bsc-2627",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2F1-Ligaspiele-Pokalspiele%2F16-Hertha-H%2F_1200x630_crop_center-center_82_none%2FFCSP_YD-04001.jpg%3Fv%3D1797691288%252C0.5047%252C0.5497&w=400&output=webp&q=70",
+      "publisert": "2026-12-19T00:00"
+    },
+    {
+      "title_no": "1-4 på Millerntor: Kiezkicker taper mot serieleder Hertha BSC",
+      "title_de": "1:4 am Millerntor: Kiezkicker verlieren gegen Tabellenführer Hertha BSC",
+      "url": "https://www.fcstpauli.com/news/spielbericht-heimspiel-hertha-bsc-2627",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2F1-Ligaspiele-Pokalspiele%2F16-Hertha-H%2F_1200x630_crop_center-center_82_none%2FFCSP_YD-03958.jpg%3Fv%3D1797688674%252C0.4763%252C0.3668&w=400&output=webp&q=70",
+      "publisert": "2026-12-19T00:00"
+    },
+    {
       "title_no": "Et stykke Millerntor under juletreet",
       "title_de": "Ein Stück Millerntor unterm Weihnachtsbaum",
       "url": "https://www.fcstpauli.com/news/genossenschaft-letzte-anteile-weihnachten-2026",
@@ -19,20 +33,6 @@
       "title_de": "Das Beste kommt zum Schluss: Kiezkicker empfangen Spitzenreiter Hertha BSC",
       "url": "https://www.fcstpauli.com/news/vorbericht-heimspiel-hertha-bsc-2627",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2FMannschaft%2F0-Collagen%2F_1200x630_crop_center-center_82_none%2FFC-St.-Pauli-vs-Hertha-BSC.jpg%3Fv%3D1797600071%252C0.2559%252C0.3782&w=400&output=webp&q=70",
-      "publisert": "2026-12-18T00:00"
-    },
-    {
-      "title_no": "Mer enn bare et fint øyeblikksbilde: Slik gikk første halvår på de grunnleggende og avanserte områdene.",
-      "title_de": "Mehr als eine schöne Momentaufnahme: So lief das Halbjahr im Grundlagen- und Aufbaubereich",
-      "url": "https://www.fcstpauli.com/news/halbjahresbericht-aufbau-und-grundlagenbereich-2026",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F2-Nachwuchs%2FSaison-2026-2027%2FAufbaubereich%2F_1200x630_crop_center-center_82_none%2FFCSP_YD-07054.jpg%3Fv%3D1797572543%252C0.4905%252C0.258&w=400&output=webp&q=70",
-      "publisert": "2026-12-18T00:00"
-    },
-    {
-      "title_no": "Toppkamper på Millerntor mot Kiel og Bielefeld",
-      "title_de": "Topspiele am Millerntor gegen Kiel und Bielefeld",
-      "url": "https://www.fcstpauli.com/news/terminierung-spieltage-19-bis-22-saison-2627",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FMillerntor%2FStadion%2FNordtrib%25C3%25BCne%2F_1200x630_crop_center-center_82_none%2FIMG_6379.jpg%3Fv%3D1797583910%252C0.5056%252C0.4364&w=400&output=webp&q=70",
       "publisert": "2026-12-18T00:00"
     }
   ],
@@ -249,8 +249,8 @@
     {
       "matchId": 83870,
       "motstander": "Holstein Kiel",
-      "dato": "2027-01-31",
-      "tid": "13:30",
+      "dato": "2027-01-30",
+      "tid": "20:30",
       "turnering": "2. Bundesliga",
       "hjemme": true,
       "stadion": "Millerntor-Stadion, Hamburg"
@@ -258,8 +258,8 @@
     {
       "matchId": 83889,
       "motstander": "1. FC Kaiserslautern",
-      "dato": "2027-02-07",
-      "tid": "13:30",
+      "dato": "2027-02-06",
+      "tid": "13:00",
       "turnering": "2. Bundesliga",
       "hjemme": false,
       "stadion": "Fritz-Walter-Stadion, Kaiserslautern"
@@ -267,8 +267,8 @@
     {
       "matchId": 83896,
       "motstander": "DSC Arminia Bielefeld",
-      "dato": "2027-02-14",
-      "tid": "13:30",
+      "dato": "2027-02-13",
+      "tid": "20:30",
       "turnering": "2. Bundesliga",
       "hjemme": true,
       "stadion": "Millerntor-Stadion, Hamburg"
@@ -276,8 +276,8 @@
     {
       "matchId": 83905,
       "motstander": "VfL Wolfsburg",
-      "dato": "2027-02-21",
-      "tid": "13:30",
+      "dato": "2027-02-19",
+      "tid": "18:30",
       "turnering": "2. Bundesliga",
       "hjemme": false,
       "stadion": "Volkswagen Arena, Wolfsburg"
@@ -828,5 +828,5 @@
   "medlemstall": {
     "betalende": 32
   },
-  "updated": "2026-12-19T14:00:01Z"
+  "updated": "2026-12-19T18:12:07Z"
 }
