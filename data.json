@@ -1,13 +1,6 @@
 {
   "fcstpauli_news": [
     {
-      "title_no": "Det beste har ennå ikke kommet: Kiezkicker tar imot serieleder Hertha BSC",
-      "title_de": "Das Beste kommt zum Schluss: Kiezkicker empfangen Spitzenreiter Hertha BSC",
-      "url": "https://www.fcstpauli.com/news/vorbericht-heimspiel-hertha-bsc-2627",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2FMannschaft%2F0-Collagen%2F_1200x630_crop_center-center_82_none%2FFC-St.-Pauli-vs-Hertha-BSC.jpg%3Fv%3D1797600071%252C0.2559%252C0.3782&w=400&output=webp&q=70",
-      "publisert": "2026-12-18T00:00"
-    },
-    {
       "title_no": "Et stykke Millerntor under juletreet",
       "title_de": "Ein Stück Millerntor unterm Weihnachtsbaum",
       "url": "https://www.fcstpauli.com/news/genossenschaft-letzte-anteile-weihnachten-2026",
@@ -19,6 +12,13 @@
       "title_de": "Das geht am Wochenende",
       "url": "https://www.fcstpauli.com/news/fcsp-am-wochenende-kw51-2026",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFCSP-am-WE%2F2627%2F_1200x630_crop_center-center_82_none%2FFCSP_YD-3151.jpg%3Fv%3D1797572434%252C0.5298%252C0.4668&w=400&output=webp&q=70",
+      "publisert": "2026-12-18T00:00"
+    },
+    {
+      "title_no": "Det beste har ennå ikke kommet: Kiezkicker tar imot serieleder Hertha BSC",
+      "title_de": "Das Beste kommt zum Schluss: Kiezkicker empfangen Spitzenreiter Hertha BSC",
+      "url": "https://www.fcstpauli.com/news/vorbericht-heimspiel-hertha-bsc-2627",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2FMannschaft%2F0-Collagen%2F_1200x630_crop_center-center_82_none%2FFC-St.-Pauli-vs-Hertha-BSC.jpg%3Fv%3D1797600071%252C0.2559%252C0.3782&w=400&output=webp&q=70",
       "publisert": "2026-12-18T00:00"
     },
     {
@@ -74,14 +74,14 @@
     }
   ],
   "next_match": {
-    "matchId": 83753,
-    "motstander": "Hertha BSC",
-    "dato": "2026-12-19",
+    "matchId": 83776,
+    "motstander": "Eintracht Braunschweig",
+    "dato": "2027-01-16",
     "tid": "13:00",
-    "kickoff_iso": "2026-12-19T13:00:00+01:00",
+    "kickoff_iso": "2027-01-16T13:00:00+01:00",
     "turnering": "2. Bundesliga",
-    "hjemme": true,
-    "stadion": "Millerntor-Stadion, Hamburg"
+    "hjemme": false,
+    "stadion": "Eintracht-Stadion, Braunschweig"
   },
   "kampplan": [
     {
@@ -828,5 +828,5 @@
   "medlemstall": {
     "betalende": 32
   },
-  "updated": "2026-12-19T07:40:24Z"
+  "updated": "2026-12-19T14:00:01Z"
 }
