@@ -1,7 +1,7 @@
 {
   "fcstpauli_news": [
     {
-      "title_no": "Der FC St. Pauli trauert um Michael Brandt",
+      "title_no": "FC St. Pauli sørger over tapet av Michael Brandt",
       "title_de": "Der FC St. Pauli trauert um Michael Brandt",
       "url": "https://www.fcstpauli.com/news/der-fc-st-pauli-trauert-um-michael-brandt",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F2-Nachwuchs%2FSaison-2026-2027%2FAufbaubereich%2F_1200x630_crop_center-center_82_none%2FFCSP_YD-00504-1-1.jpg%3Fv%3D1797795997%252C0.4992%252C0.3684&w=400&output=webp&q=70",
@@ -828,5 +828,5 @@
   "medlemstall": {
     "betalende": 32
   },
-  "updated": "2026-12-20T20:33:13Z"
+  "updated": "2026-12-20T23:47:41Z"
 }
