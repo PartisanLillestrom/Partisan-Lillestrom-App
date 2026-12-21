@@ -1,6 +1,13 @@
 {
   "fcstpauli_news": [
     {
+      "title_no": "Fyrverkeri på Millerntor stadion: FC St. Pauli ber om informasjon",
+      "title_de": "Böller im Millerntor-Stadion: FC St. Pauli bittet um Hinweise",
+      "url": "https://www.fcstpauli.com/news/boeller-im-millerntor-stadion-fc-st-pauli-bittet-um-hinweise",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FMillerntor%2FStadion%2FAllgemeine-Fotos%2F_1200x630_crop_center-center_82_none%2F2627_MD01_STPSGF_JP_00193.jpg%3Fv%3D1797531823%252C0.3708%252C0.5061&w=400&output=webp&q=70",
+      "publisert": "2026-12-21T00:00"
+    },
+    {
       "title_no": "Teqball-spillere lykkes på den tyske Teqball-touren",
       "title_de": "Teqballer*innen erfolgreich bei der German Teqball Tour",
       "url": "https://www.fcstpauli.com/news/teqballteam-erfolgreich-bei-der-german-teqball-tour",
@@ -26,13 +33,6 @@
       "title_de": "„Das Spiel spiegelt die Hinrunde ganz gut wider“",
       "url": "https://www.fcstpauli.com/news/stimmen-heimspiel-hertha-bsc-2627",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2F1-Ligaspiele-Pokalspiele%2F16-Hertha-H%2F_1200x630_crop_center-center_82_none%2FFCSP_YD-04001.jpg%3Fv%3D1797691288%252C0.5047%252C0.5497&w=400&output=webp&q=70",
-      "publisert": "2026-12-19T00:00"
-    },
-    {
-      "title_no": "1-4 på Millerntor: Kiezkicker taper mot serieleder Hertha BSC",
-      "title_de": "1:4 am Millerntor: Kiezkicker verlieren gegen Tabellenführer Hertha BSC",
-      "url": "https://www.fcstpauli.com/news/spielbericht-heimspiel-hertha-bsc-2627",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2F1-Ligaspiele-Pokalspiele%2F16-Hertha-H%2F_1200x630_crop_center-center_82_none%2FFCSP_YD-03958.jpg%3Fv%3D1797688674%252C0.4763%252C0.3668&w=400&output=webp&q=70",
       "publisert": "2026-12-19T00:00"
     }
   ],
@@ -828,5 +828,5 @@
   "medlemstall": {
     "betalende": 32
   },
-  "updated": "2026-12-21T12:49:22Z"
+  "updated": "2026-12-21T21:36:55Z"
 }
