@@ -1,6 +1,13 @@
 {
   "fcstpauli_news": [
     {
+      "title_no": "Billettinformasjon for hjemmekampen mot Holstein Kiel",
+      "title_de": "Ticket-Infos zum Heimspiel gegen Holstein Kiel",
+      "url": "https://www.fcstpauli.com/news/ticket-infos-heimspiel-holstein-kiel-2627",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2F1-Ligaspiele-Pokalspiele%2F02-Kiel-A%2F_1200x630_crop_center-center_82_none%2FFCSP_YD-05105.jpg%3Fv%3D1797933835%252C0.5746%252C0.4765&w=400&output=webp&q=70",
+      "publisert": "2026-12-22T00:00"
+    },
+    {
       "title_no": "Fyrverkeri på Millerntor stadion: FC St. Pauli ber om informasjon",
       "title_de": "Böller im Millerntor-Stadion: FC St. Pauli bittet um Hinweise",
       "url": "https://www.fcstpauli.com/news/boeller-im-millerntor-stadion-fc-st-pauli-bittet-um-hinweise",
@@ -15,13 +22,6 @@
       "publisert": "2026-12-21T00:00"
     },
     {
-      "title_no": "FC St. Pauli sørger over tapet av Michael Brandt",
-      "title_de": "Der FC St. Pauli trauert um Michael Brandt",
-      "url": "https://www.fcstpauli.com/news/der-fc-st-pauli-trauert-um-michael-brandt",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F2-Nachwuchs%2FSaison-2026-2027%2FAufbaubereich%2F_1200x630_crop_center-center_82_none%2FFCSP_YD-00504-1-1.jpg%3Fv%3D1797795997%252C0.4992%252C0.3684&w=400&output=webp&q=70",
-      "publisert": "2026-12-20T00:00"
-    },
-    {
       "title_no": "Kort og søt desember 2026",
       "title_de": "Kurz und knackig Dezember 2026",
       "url": "https://www.fcstpauli.com/news/kurz-und-knackig-dezember-2026",
@@ -29,11 +29,11 @@
       "publisert": "2026-12-20T00:00"
     },
     {
-      "title_no": "«Kampen gjenspeiler første halvdel av sesongen ganske bra.»",
-      "title_de": "„Das Spiel spiegelt die Hinrunde ganz gut wider“",
-      "url": "https://www.fcstpauli.com/news/stimmen-heimspiel-hertha-bsc-2627",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F1-Profis%2FSaison-2026-2027%2F1-Ligaspiele-Pokalspiele%2F16-Hertha-H%2F_1200x630_crop_center-center_82_none%2FFCSP_YD-04001.jpg%3Fv%3D1797691288%252C0.5047%252C0.5497&w=400&output=webp&q=70",
-      "publisert": "2026-12-19T00:00"
+      "title_no": "FC St. Pauli sørger over tapet av Michael Brandt",
+      "title_de": "Der FC St. Pauli trauert um Michael Brandt",
+      "url": "https://www.fcstpauli.com/news/der-fc-st-pauli-trauert-um-michael-brandt",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F2-Nachwuchs%2FSaison-2026-2027%2FAufbaubereich%2F_1200x630_crop_center-center_82_none%2FFCSP_YD-00504-1-1.jpg%3Fv%3D1797795997%252C0.4992%252C0.3684&w=400&output=webp&q=70",
+      "publisert": "2026-12-20T00:00"
     }
   ],
   "millernton_news": [
@@ -828,5 +828,5 @@
   "medlemstall": {
     "betalende": 32
   },
-  "updated": "2026-12-22T09:59:07Z"
+  "updated": "2026-12-22T17:28:22Z"
 }
