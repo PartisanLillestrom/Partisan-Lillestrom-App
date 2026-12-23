@@ -1,6 +1,13 @@
 {
   "fcstpauli_news": [
     {
+      "title_no": "NLZ-Leiter Liedtke: „Die Ergebnisse sind die Folge,",
+      "title_de": "NLZ-Leiter Liedtke: „Die Ergebnisse sind die Folge,",
+      "url": "https://www.fcstpauli.com/news/interview-mit-nlz-leiter-benjamin-liedtke",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F2-Nachwuchs%2FSaison-2026-2027%2FMitarbeiterinnen%2F_1200x630_crop_center-center_82_none%2FFCP09113.jpg%3Fv%3D1798024004%252C0.5382%252C0.4065&w=400&output=webp&q=70",
+      "publisert": "2026-12-23T00:00"
+    },
+    {
       "title_no": "Billettinformasjon for hjemmekampen mot Holstein Kiel",
       "title_de": "Ticket-Infos zum Heimspiel gegen Holstein Kiel",
       "url": "https://www.fcstpauli.com/news/ticket-infos-heimspiel-holstein-kiel-2627",
@@ -26,13 +33,6 @@
       "title_de": "Kurz und knackig Dezember 2026",
       "url": "https://www.fcstpauli.com/news/kurz-und-knackig-dezember-2026",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FMillerntor%2FStadion%2FFlaggen-Sticker%2FSticker%2F_1200x630_crop_center-center_82_none%2FIMG_3713.jpg%3Fv%3D1797531790%252C0.4714%252C0.4983&w=400&output=webp&q=70",
-      "publisert": "2026-12-20T00:00"
-    },
-    {
-      "title_no": "FC St. Pauli sørger over tapet av Michael Brandt",
-      "title_de": "Der FC St. Pauli trauert um Michael Brandt",
-      "url": "https://www.fcstpauli.com/news/der-fc-st-pauli-trauert-um-michael-brandt",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapi.fcstpauli.com%2Fuploads%2Fimages%2FFu%25C3%259Fball%2F2-Nachwuchs%2FSaison-2026-2027%2FAufbaubereich%2F_1200x630_crop_center-center_82_none%2FFCSP_YD-00504-1-1.jpg%3Fv%3D1797795997%252C0.4992%252C0.3684&w=400&output=webp&q=70",
       "publisert": "2026-12-20T00:00"
     }
   ],
@@ -828,5 +828,5 @@
   "medlemstall": {
     "betalende": 32
   },
-  "updated": "2026-12-23T09:45:50Z"
+  "updated": "2026-12-23T17:09:50Z"
 }
